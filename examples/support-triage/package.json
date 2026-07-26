@@ -1,0 +1,21 @@
+{
+  "name": "@patience/example-support-triage",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@patience/core": "workspace:*",
+    "@patience/runtime": "workspace:*",
+    "@patience/storage-memory": "workspace:*",
+    "@patience/testing": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3"
+  }
+}

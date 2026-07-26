@@ -1,0 +1,13 @@
+node_modules
+dist
+*.tsbuildinfo
+.DS_Store
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+document-review.db
+.env
+.env.*
+coverage
+.turbo

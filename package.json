@@ -1,0 +1,17 @@
+{
+  "name": "patience",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A TypeScript framework for building durable AI agents as dynamic queues of typed tasks.",
+  "scripts": {
+    "build": "pnpm -r run build",
+    "test": "pnpm -r run test",
+    "typecheck": "pnpm -r run typecheck",
+    "clean": "pnpm -r run clean"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@10.12.1",
+  "license": "MIT"
+}
